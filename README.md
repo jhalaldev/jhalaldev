@@ -49,14 +49,15 @@
 <p align="center">
   <a href="https://github.com/jhalaldev/contacts-api"><img src="https://img.shields.io/badge/contacts--api-1A1A2E?style=for-the-badge&logo=github&logoColor=E8C468" alt="Repositorio contacts-api" /></a>
   <img src="https://img.shields.io/badge/PHP-7EC8E3?style=for-the-badge&logo=php&logoColor=0d0d1a" alt="Hecho con PHP" />
+  <img src="https://img.shields.io/badge/MySQL-7EC8E3?style=for-the-badge&logo=mysql&logoColor=0d0d1a" alt="Base de datos MySQL" />
   <br />
-  API para gestionar contactos, construida en PHP.
+  API REST para gestionar contactos, construida en PHP con MySQL.
 </p>
 
 <h2 align="center">Ahora mismo</h2>
 
 <p align="center">
-  ⚡ Automatizando tareas repetitivas con Python<br />
+  ⚡ Automatizando tareas repetitivas con JavaScript y TypeScript<br />
   🤖 Explorando agentes de IA que trabajan conectados a APIs<br />
   📱 Creando apps móviles con Flutter y Dart
 </p>
