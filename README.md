@@ -10,7 +10,7 @@
 <p align="center">
   Estudiante de Programación.<br />
   Me enfoco en automatización, desarrollo web e inteligencia artificial y muchísimo mas.<br />
-  Actualmente en aprendizaje abierto hacia el desarrollo de aplicaciones móviles.
+  También desarrollo aplicaciones móviles con Flutter y Dart.
 </p>
 <p align="center">
   <a href="mailto:addununeznunezavila@gmail.com"><img src="https://img.shields.io/badge/Contactar-E8C468?style=for-the-badge&logo=gmail&logoColor=0d0d1a" alt="Enviar correo" /></a>
@@ -31,15 +31,34 @@
   <img src="https://img.shields.io/badge/CSS3-E8C468?style=for-the-badge&logo=css3&logoColor=0d0d1a" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-E8C468?style=for-the-badge&logo=javascript&logoColor=0d0d1a" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Dart-E8C468?style=for-the-badge&logo=dart&logoColor=0d0d1a" alt="Dart" />
+  <img src="https://img.shields.io/badge/Flutter-E8C468?style=for-the-badge&logo=flutter&logoColor=0d0d1a" alt="Flutter" />
   <br />
   <img src="https://img.shields.io/badge/Java-7EC8E3?style=for-the-badge&logo=openjdk&logoColor=0d0d1a" alt="Java" />
   <img src="https://img.shields.io/badge/TypeScript-7EC8E3?style=for-the-badge&logo=typescript&logoColor=0d0d1a" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-7EC8E3?style=for-the-badge&logo=php&logoColor=0d0d1a" alt="PHP" />
   <img src="https://img.shields.io/badge/MySQL-7EC8E3?style=for-the-badge&logo=mysql&logoColor=0d0d1a" alt="MySQL" />
   <img src="https://img.shields.io/badge/Power%20BI-7EC8E3?style=for-the-badge&logo=powerbi&logoColor=0d0d1a" alt="Power BI" />
   <img src="https://img.shields.io/badge/Excel-E8C468?style=for-the-badge&logo=microsoftexcel&logoColor=0d0d1a" alt="Excel" />
 </p>
 <p align="center">
   <img src="./assets/web-frame-bottom.svg" width="100%" alt="Telarañas decorativas" />
+</p>
+
+<h2 align="center">Proyecto destacado</h2>
+
+<p align="center">
+  <a href="https://github.com/jhalaldev/contacts-api"><img src="https://img.shields.io/badge/contacts--api-1A1A2E?style=for-the-badge&logo=github&logoColor=E8C468" alt="Repositorio contacts-api" /></a>
+  <img src="https://img.shields.io/badge/PHP-7EC8E3?style=for-the-badge&logo=php&logoColor=0d0d1a" alt="Hecho con PHP" />
+  <br />
+  API para gestionar contactos, construida en PHP.
+</p>
+
+<h2 align="center">Ahora mismo</h2>
+
+<p align="center">
+  ⚡ Automatizando tareas repetitivas con Python<br />
+  🤖 Explorando agentes de IA que trabajan conectados a APIs<br />
+  📱 Creando apps móviles con Flutter y Dart
 </p>
 
  
