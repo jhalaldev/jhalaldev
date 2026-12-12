@@ -1,0 +1,32 @@
+name: Serpiente de contribuciones
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # cada 12 horas
+  workflow_dispatch:         # permite ejecutarlo a mano desde la pestaña Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generar la serpiente
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#1a1a2e&color_dots=#ebedf0,#f3e3b3,#e8c468,#c9a443,#8a6d1f
+            dist/snake-dark.svg?color_snake=#7ec8e3&color_dots=#1a1a2e,#3d3520,#7a6a35,#b89a4a,#e8c468&color_background=#0d0d1a
+
+      - name: Publicar en la rama output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
