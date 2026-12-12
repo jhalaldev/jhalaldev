@@ -142,18 +142,26 @@
 <h2 align="center">Proyectos</h2>
 
 <p align="center">
-  <a href="https://github.com/jhalaldev/contacts-api"><img src="https://github-stats-extended.vercel.app/api/pin/?username=jhalaldev&repo=contacts-api&hide_border=true&bg_color=0d0d1a&title_color=e8c468&icon_color=7ec8e3&text_color=c9d1d9" alt="contacts-api" /></a>
+  <a href="https://github.com/jhalaldev/ADSO-LABS"><img src="https://github-stats-extended.vercel.app/api/pin/?username=jhalaldev&repo=ADSO-LABS&hide_border=true&bg_color=0d0d1a&title_color=e8c468&icon_color=7ec8e3&text_color=c9d1d9" alt="ADSO-LABS" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP-7EC8E3?style=for-the-badge&logo=php&logoColor=0d0d1a" alt="Hecho con PHP" />
-  <img src="https://img.shields.io/badge/MySQL-7EC8E3?style=for-the-badge&logo=mysql&logoColor=0d0d1a" alt="Base de datos MySQL" />
-  <br />
-  API REST para gestionar contactos, construida en PHP con MySQL.
+  <img src="https://img.shields.io/badge/.NET%209-7EC8E3?style=for-the-badge&logo=dotnet&logoColor=0d0d1a" alt=".NET 9" />
+  <img src="https://img.shields.io/badge/C%23-7EC8E3?style=for-the-badge&logo=csharp&logoColor=0d0d1a" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/Blazor%20Server-7EC8E3?style=for-the-badge&logo=blazor&logoColor=0d0d1a" alt="Blazor Server" />
+  <img src="https://img.shields.io/badge/SQL%20Server-7EC8E3?style=for-the-badge&logo=microsoftsqlserver&logoColor=0d0d1a" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/En%20desarrollo-E8C468?style=for-the-badge&logoColor=0d0d1a" alt="Estado: en desarrollo" />
+</p>
+
+<p align="center">
+  Plataforma web de gestión académica para el programa <b>ADSO del SENA</b>.<br />
+  Centraliza fichas, aprendices, instructores, competencias, asistencia y juicios evaluativos,<br />
+  con una API REST, arquitectura por capas (Core · Application · Infrastructure · Web)<br />
+  y un módulo de IA para predecir compatibilidad.
 </p>
 
 <!--
-  Para mostrar más repositorios en cuadrícula 2x2, reemplaza el bloque de contacts-api
+  Para mostrar más repositorios en cuadrícula 2x2, reemplaza el bloque de ADSO-LABS
   por esta tabla y cambia NOMBRE-REPO por el nombre de cada repositorio:
 
 <table align="center">
