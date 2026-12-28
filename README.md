@@ -141,6 +141,47 @@
 
 <h2 align="center">Proyectos</h2>
 
+<h3 align="center">Mis apps</h3>
+
+<p align="center">
+  Tres apps gratis, sin cuentas ni anuncios, que se instalan en el celular desde el navegador.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://fynx-7nu.pages.dev"><img src="https://fynx-7nu.pages.dev/icons/Icon-192.png" width="88" alt="Ícono de Fynx" /></a>
+      <h3>Fynx</h3>
+      <i>Primero yo. Después también.</i><br /><br />
+      Gym, comida y finanzas personales, unidos por rachas y logros.<br /><br />
+      <a href="https://fynx-7nu.pages.dev"><img src="https://img.shields.io/badge/Abrir%20Fynx-E8C468?style=for-the-badge" alt="Abrir Fynx" /></a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://vynx-bl5.pages.dev"><img src="https://vynx-bl5.pages.dev/icons/Icon-192.png" width="88" alt="Ícono de Vynx" /></a>
+      <h3>Vynx</h3>
+      <i>Tócala, mézclala y no pares.</i><br /><br />
+      Escucha tus canciones, dice cuáles pegan y las mezcla como un DJ.<br /><br />
+      <a href="https://vynx-bl5.pages.dev"><img src="https://img.shields.io/badge/Abrir%20Vynx-E8C468?style=for-the-badge" alt="Abrir Vynx" /></a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://torynx.pages.dev"><img src="https://torynx.pages.dev/icons/Icon-192.png" width="88" alt="Ícono de Torynx" /></a>
+      <h3>Torynx</h3>
+      <i>Tu moto, pieza por pieza.</i><br /><br />
+      Busca una moto, desármala, modifícala y sal a rodarla.<br /><br />
+      <a href="https://torynx.pages.dev"><img src="https://img.shields.io/badge/Abrir%20Torynx-E8C468?style=for-the-badge" alt="Abrir Torynx" /></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-7EC8E3?style=for-the-badge&logo=flutter&logoColor=0d0d1a" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-7EC8E3?style=for-the-badge&logo=dart&logoColor=0d0d1a" alt="Dart" />
+  <img src="https://img.shields.io/badge/PWA-7EC8E3?style=for-the-badge&logo=pwa&logoColor=0d0d1a" alt="PWA" />
+  <img src="https://img.shields.io/badge/En%20desarrollo-E8C468?style=for-the-badge&logoColor=0d0d1a" alt="Estado: en desarrollo" />
+</p>
+
+<br />
+
 <p align="center">
   <a href="https://github.com/jhalaldev/ADSO-LABS"><img src="https://github-stats-extended.vercel.app/api/pin/?username=jhalaldev&repo=ADSO-LABS&hide_border=true&bg_color=0d0d1a&title_color=e8c468&icon_color=7ec8e3&text_color=c9d1d9" alt="ADSO-LABS" /></a>
 </p>
