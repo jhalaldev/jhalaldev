@@ -182,9 +182,19 @@
 
 <br />
 
-<p align="center">
-  <a href="https://github.com/jhalaldev/ADSO-LABS"><img src="https://github-stats-extended.vercel.app/api/pin/?username=jhalaldev&repo=ADSO-LABS&hide_border=true&bg_color=0d0d1a&title_color=e8c468&icon_color=7ec8e3&text_color=c9d1d9" alt="ADSO-LABS" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="640">
+      <a href="https://github.com/jhalaldev/ADSO-LABS"><img src="./assets/adso-labs-banner.png" width="600" alt="Logo de ADSO Labs" /></a>
+      <h3>ADSO Labs</h3>
+      <i>La gestión académica del programa ADSO del SENA, en un solo lugar.</i><br /><br />
+      Centraliza fichas, aprendices, instructores, competencias,<br />
+      asistencia y juicios evaluativos, con una <b>API REST</b>, arquitectura<br />
+      por capas y un módulo de <b>IA</b> para predecir compatibilidad.<br /><br />
+      <a href="https://github.com/jhalaldev/ADSO-LABS"><img src="https://img.shields.io/badge/Ver%20proyecto-E8C468?style=for-the-badge&logo=github&logoColor=0d0d1a" alt="Ver ADSO Labs" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/.NET%209-7EC8E3?style=for-the-badge&logo=dotnet&logoColor=0d0d1a" alt=".NET 9" />
@@ -192,13 +202,6 @@
   <img src="https://img.shields.io/badge/Blazor%20Server-7EC8E3?style=for-the-badge&logo=blazor&logoColor=0d0d1a" alt="Blazor Server" />
   <img src="https://img.shields.io/badge/SQL%20Server-7EC8E3?style=for-the-badge&logo=microsoftsqlserver&logoColor=0d0d1a" alt="SQL Server" />
   <img src="https://img.shields.io/badge/En%20desarrollo-E8C468?style=for-the-badge&logoColor=0d0d1a" alt="Estado: en desarrollo" />
-</p>
-
-<p align="center">
-  Plataforma web de gestión académica para el programa <b>ADSO del SENA</b>.<br />
-  Centraliza fichas, aprendices, instructores, competencias, asistencia y juicios evaluativos,<br />
-  con una API REST, arquitectura por capas (Core · Application · Infrastructure · Web)<br />
-  y un módulo de IA para predecir compatibilidad.
 </p>
 
 <br />
