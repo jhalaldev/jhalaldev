@@ -201,6 +201,27 @@
   y un módulo de IA para predecir compatibilidad.
 </p>
 
+<br />
+
+<h3 align="center">Código abierto</h3>
+
+<p align="center">
+  <a href="https://github.com/codeWithNitish01/OpenUltron"><img src="https://github-stats-extended.vercel.app/api/pin/?username=codeWithNitish01&repo=OpenUltron&show_owner=true&hide_border=true&bg_color=0d0d1a&title_color=e8c468&icon_color=7ec8e3&text_color=c9d1d9" alt="OpenUltron, de codeWithNitish01" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-7EC8E3?style=for-the-badge&logo=python&logoColor=0d0d1a" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-7EC8E3?style=for-the-badge&logo=typescript&logoColor=0d0d1a" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-7EC8E3?style=for-the-badge&logo=react&logoColor=0d0d1a" alt="React" />
+  <a href="https://github.com/codeWithNitish01/OpenUltron/pulls?q=is%3Apr+author%3Ajhalaldev"><img src="https://img.shields.io/badge/Mis%20aportes-E8C468?style=for-the-badge&logo=github&logoColor=0d0d1a" alt="Ver mis aportes a OpenUltron" /></a>
+</p>
+
+<p align="center">
+  Colaboro en <b>OpenUltron</b>, un asistente de voz con IA para Windows y Android.<br />
+  Trabajo en su versión en <b>español</b> y corrijo errores,<br />
+  como el que impedía usar sus herramientas con Gemini 3.
+</p>
+
 <!--
   Para mostrar más repositorios en cuadrícula 2x2, reemplaza el bloque de ADSO-LABS
   por esta tabla y cambia NOMBRE-REPO por el nombre de cada repositorio:
